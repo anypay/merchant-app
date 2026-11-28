@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
-  <a href="https://github.com/anypay/merchant-app/releases"><img src="https://img.shields.io/badge/version-2.3.1-00AB55?style=for-the-badge&labelColor=161C24" alt="Version 2.3.1" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
+  <a href="https://github.com/anypay/merchant-app/releases"><img src="https://img.shields.io/badge/version-2.3.1-0077C0?style=for-the-badge&labelColor=161616" alt="Version 2.3.1" /></a>
   <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Built with Flutter" /></a>
   <a href="https://www.anypayx.com/download/ios"><img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS" /></a>
   <a href="https://www.anypayx.com/download/android"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
@@ -159,7 +159,7 @@ This sends a test Firebase message to a registered device token. Update the `DAT
 
 3. **Code Signing & Keystore Management** — The build process embeds base64-encoded keystores in CI. Migrate to CircleCI contexts or GitHub Secrets for keystore storage. Document the keystore rotation process and add a local signing guide for contributors.
 
-4. **UI/UX Polish & Dark Mode** — The app supports dark mode via `AppController.enableDarkMode`, but the implementation is incomplete (MUI theme colors from `anypay` web are hardcoded, not aligned with the official Anypay brand palette `#00AB55` / `#161C24`). Audit `lib/app_controller.dart` and `lib/main.dart` to unify the theme with `anypayx.com` marketing palette.
+4. **UI/UX Polish & Dark Mode** — The app supports dark mode via `AppController.enableDarkMode`, but the implementation is incomplete (MUI theme colors from `anypay` web are hardcoded, not aligned with the official Anypay brand palette `#0077C0` / `#161616`). Audit `lib/app_controller.dart` and `lib/main.dart` to unify the theme with `anypayx.com` marketing palette.
 
 5. **Offline Mode & Local Invoice Storage** — The app generates invoices via API call, which fails without connectivity. Implement a local invoice queue using `sqflite` or `hive` to cache invoices offline, then sync them when network is restored. This is critical for pop-up vendors and markets with unreliable connectivity.
 
@@ -198,6 +198,6 @@ The app integrates with open-source dependencies listed in `pubspec.yaml`, each 
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
